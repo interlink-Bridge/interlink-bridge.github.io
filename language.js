@@ -1,0 +1,1 @@
+"use strict";(()=>{const buttons=["de","en"];function setLanguage(lang){if(!buttons.includes(lang))return;document.documentElement.lang=lang;for(const id of buttons){document.getElementById(id).setAttribute("aria-pressed",String(id===lang));}}for(const id of buttons){document.getElementById(id).addEventListener("click",()=>setLanguage(id));}setLanguage("de");})();
