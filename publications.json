@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-04",
   "complete": false,
-  "source": "Open-labelled entries in author's Zenodo uploads dashboard, first page of default and all-versions views; restricted entries excluded",
+  "source": "Published Open-labelled entries in author's Zenodo uploads dashboard, first pages of default, all-versions and open-access filtered views; draft and restricted entries excluded",
   "records": [
     {
       "title": "Evidence Integrity for Municipal Infrastructure Decisions: A fail-closed change and attestation workflow for a municipal data-centre assessment cockpit",
@@ -78,6 +78,54 @@
       "successor": "24352407",
       "access": "open",
       "doi": "10.5281/zenodo.23055369"
+    },
+    {
+      "title": "Structural Sovereignty and Execution-Bound Governance: Foundational Reference Formulation of the Federated Permit Architecture",
+      "id": "21868453",
+      "date": "2026-08-10",
+      "version": "v1.0",
+      "type": "Preprint",
+      "de": "Referenzarchitektur für föderierte Ausführungsfreigaben und die Trennung von Vorschlag, Autorität, menschlichem Commit und Ausführung. Keine physische Siliziumvalidierung oder rechtliche Zertifizierung.",
+      "en": "Reference architecture for federated execution permits and separation of proposal, authority, human commit and execution. No physical silicon validation or legal certification.",
+      "area": "KI-Governance · AI governance",
+      "access": "open",
+      "doi": "10.5281/zenodo.21868453"
+    },
+    {
+      "title": "Directed Computer-Assisted Certification of a Local Order-10 Operator-Chain Corridor on the Real Interval 5 ≤ s ≤ 14.25 via a Fixed Uniform b₁ Remainder Coefficient, Proof-Preserving Critical-Block Adaptation, and Panel-Aligned Derivative-Group Enclosures",
+      "id": "21713814",
+      "date": "2026-07-31",
+      "version": "v1.1",
+      "type": "Preprint",
+      "de": "Gerichtete computerassistierte Positivitäts- und Korridorzertifikate für eine konstruierte lokale Operatorkette auf [5, 14.25]. Keine Behauptung zur Riemannschen Vermutung oder Fortsetzung über das Intervall hinaus.",
+      "en": "Directed computer-assisted positivity and corridor certificates for a constructed local operator chain on [5, 14.25]. No Riemann Hypothesis claim or continuation beyond that interval.",
+      "area": "Mathematik · Mathematics",
+      "access": "open",
+      "doi": "10.5281/zenodo.21713814"
+    },
+    {
+      "title": "Interlink Bridge — Structural Execution Architecture for Governable AI Systems: Public Repository Index and Rights Boundary (v0.1)",
+      "id": "21136196",
+      "date": "2026-07-02",
+      "version": "v1",
+      "type": "Technical note",
+      "de": "Öffentlicher Architekturindex und Abgrenzung der Rechte für kontrollierbare KI-gestützte Systeme. Geschützte Implementierungen und Produktivpakete sind nicht enthalten.",
+      "en": "Public architecture index and rights boundary for governable AI-supported systems. Protected implementations and production packages are excluded.",
+      "area": "KI-Governance · AI governance",
+      "access": "open",
+      "doi": "10.5281/zenodo.21136196"
+    },
+    {
+      "title": "KWI LIAN Infrastructure Edition P1: Local AI Infrastructure for Traceable Document Workflows — Core Schemas, Governance Layer and Adapter Architecture for LibreOffice Writer and Calc",
+      "id": "20691127",
+      "date": "2026-06-14",
+      "version": "v1",
+      "type": "Working paper",
+      "de": "Lokale Arbeits- und Nachweisinfrastruktur für Dokumentprozesse: Kernschemas, Governance-Schicht und Adapterarchitektur für LibreOffice Writer und Calc. Die Erweiterungen sind separat veröffentlicht.",
+      "en": "Local work and evidence infrastructure for document workflows: core schemas, governance layer and adapter architecture for LibreOffice Writer and Calc. Extensions are published separately.",
+      "area": "Integrity Engineering",
+      "access": "open",
+      "doi": "10.5281/zenodo.20691127"
     }
   ]
 }
