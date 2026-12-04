@@ -1,0 +1,43 @@
+{
+  "as_of": "2026-12-04",
+  "complete": false,
+  "source": "Open-labelled entries in author Zenodo uploads dashboard, first page only",
+  "records": [
+    {
+      "title": "Evidence Integrity for Municipal Infrastructure Decisions: A fail-closed change and attestation workflow for a municipal data-centre assessment cockpit",
+      "id": "24826401",
+      "date": "2026-12-04",
+      "version": "v0.1",
+      "type": "Report",
+      "de": "Kommunale Nachweisführung: experimentelle Änderungskontrolle, Manifestbindung, Signatur und Laborzeitstempel. Keine Produktivfreigabe.",
+      "en": "Municipal evidence documentation: experimental change control, manifest binding, signature and laboratory timestamp. No production admission.",
+      "area": "Kommunen · Municipal governance",
+      "access": "open",
+      "doi": "10.5281/zenodo.24826401"
+    },
+    {
+      "title": "On Gröchenig's Problem 2.4 - A Two-Sided Alternation Criterion for Infinite Totally Positive Matrices and Automatic Exponential Localization",
+      "id": "24712476",
+      "date": "2026-12-01",
+      "version": "v1.2",
+      "type": "Preprint",
+      "de": "Zweiseitiges Alternationskriterium für unendliche total positive Matrizen und exponentielle Lokalisierung. Nicht unabhängig begutachtet.",
+      "en": "Two-sided alternation criterion for infinite totally positive matrices and exponential localization. Not independently peer reviewed.",
+      "area": "Mathematik · Mathematics",
+      "access": "open",
+      "doi": "10.5281/zenodo.24712476"
+    },
+    {
+      "title": "On Gröchenig's Problem 4.12: Failure and Central-Dominance Repair of Beurling-Density Variation Diminution for Gaussian Shifts",
+      "id": "24352407",
+      "date": "2026-11-18",
+      "version": "v2.2",
+      "type": "Preprint",
+      "de": "Gegenbeispiele und zentrales Dominanzkriterium zur Variationsverminderung bei Gaußschen Verschiebungen. Nicht unabhängig begutachtet.",
+      "en": "Counterexamples and central-dominance criterion for variation diminution of Gaussian shifts. Not independently peer reviewed.",
+      "area": "Mathematik · Mathematics",
+      "access": "open",
+      "doi": "10.5281/zenodo.24352407"
+    }
+  ]
+}
