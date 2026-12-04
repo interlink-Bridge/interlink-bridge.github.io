@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-04",
-  "complete": false,
-  "source": "Published Open-labelled entries in author's Zenodo uploads dashboard, first two open-filtered pages plus two historical versions; drafts, restricted entries and records with conflicting circulation notices excluded",
+  "complete": true,
+  "source": "Published Open-labelled entries in author's Zenodo uploads dashboard, all three open-filtered pages plus two historical versions; drafts, restricted entries and records with conflicting circulation notices excluded",
   "records": [
     {
       "title": "Evidence Integrity for Municipal Infrastructure Decisions: A fail-closed change and attestation workflow for a municipal data-centre assessment cockpit",
@@ -474,6 +474,111 @@
       "en": "Architecture concept for human decision authority over consequential AI-supported actions.",
       "access": "open",
       "doi": "10.5281/zenodo.19054453"
+    },
+    {
+      "id": "19023078",
+      "date": "2026-03-14",
+      "version": "v1",
+      "type": "Preprint",
+      "title": "The Commit Boundary Manifesto: The Core Governance Problem of Modern AI Systems",
+      "area": "KI-Governance · AI governance",
+      "de": "Manifest zur Trennung von generiertem Vorschlag und verbindlichem Zustandsübergang. Geschützte Implementierungen bleiben ausgeschlossen.",
+      "en": "Manifesto separating generated proposals from binding state transitions. Protected implementations remain excluded.",
+      "access": "open",
+      "doi": "10.5281/zenodo.19023078"
+    },
+    {
+      "id": "19005223",
+      "date": "2026-03-13",
+      "version": "v1",
+      "type": "Standard",
+      "title": "Probabilistic Cognition, Deterministic Safety: A Governance Architecture for AI Systems Operating in Consequence Environments",
+      "area": "KI-Governance · AI governance",
+      "de": "Autoreneigene Architekturspezifikation zur Trennung probabilistischer Kognition und deterministischer Entscheidungsgrenzen; keine akkreditierte Norm.",
+      "en": "Author's architecture specification separating probabilistic cognition from deterministic decision boundaries; not an accredited standard.",
+      "access": "open",
+      "doi": "10.5281/zenodo.19005223"
+    },
+    {
+      "id": "18988485",
+      "date": "2026-03-12",
+      "version": "v1",
+      "type": "Preprint",
+      "title": "Structural Sovereignty: A Governance Architecture for High-Consequence Human–AI Systems",
+      "area": "KI-Governance · AI governance",
+      "de": "Konzeptionelle Architektur für menschliche Entscheidungsautorität bei folgenreichen KI-Systemen. Keine unabhängige Konformitätsfeststellung.",
+      "en": "Conceptual architecture for human decision authority in consequential AI systems. No independent conformity determination.",
+      "access": "open",
+      "doi": "10.5281/zenodo.18988485"
+    },
+    {
+      "id": "18980560",
+      "date": "2026-03-12",
+      "version": "v1",
+      "type": "Preprint",
+      "title": "UGA-01: Unified Governance Architecture — Constraint-First Runtime Design for Governable AI Systems and Long-Horizon Human–AI Collaboration.  (Framework-Stack):",
+      "area": "KI-Governance · AI governance",
+      "de": "Konzeptioneller Rahmen für Zustandskontinuität, Delegationsgrenzen und menschliche Entscheidungsverantwortung. Keine geschützten Implementierungsdetails.",
+      "en": "Conceptual framework for state continuity, delegation boundaries and human decision authority. Protected implementation details excluded.",
+      "access": "open",
+      "doi": "10.5281/zenodo.18980560"
+    },
+    {
+      "id": "18964964",
+      "date": "2026-03-11",
+      "version": "v1",
+      "type": "Standard",
+      "title": "Universal AI Competence Test A Structural Reasoning and Architecture Awareness Benchmark",
+      "area": "KI-Governance · AI governance",
+      "de": "Autoreneigener diagnostischer Fragenkatalog für strukturelles Denken und Architekturbewusstsein; keine akkreditierte Prüfnorm.",
+      "en": "Author's diagnostic questionnaire for structural reasoning and architecture awareness; not an accredited test standard.",
+      "access": "open",
+      "doi": "10.5281/zenodo.18964964"
+    },
+    {
+      "id": "18847235",
+      "date": "2026-03-03",
+      "version": "v1",
+      "type": "Standard",
+      "title": "Technical Architecture Enforcement Framework: Structural Conformity Layer for High-Consequence AI Systems",
+      "area": "KI-Governance · AI governance",
+      "de": "Technische Autorenspezifikation zur architektonischen Interpretation regulatorischer Anforderungen. Keine rechtliche Konformitätsbescheinigung.",
+      "en": "Author's technical specification interpreting regulatory requirements architecturally. No legal conformity certificate.",
+      "access": "open",
+      "doi": "10.5281/zenodo.18847235"
+    },
+    {
+      "id": "18847120",
+      "date": "2026-03-03",
+      "version": "v1",
+      "type": "Technical note",
+      "title": "EU Artificial Intelligence Act: Pre-Compliance Inspection and Diagnostic Framework",
+      "area": "KI-Governance · AI governance",
+      "de": "Diagnostischer Referenzrahmen zur Beobachtung von Verantwortung, Zustandskontinuität und Abbruchfähigkeit vor einer formellen Konformitätsprüfung.",
+      "en": "Diagnostic reference framework for observing responsibility, state continuity and stopping capability before formal conformity assessment.",
+      "access": "open",
+      "doi": "10.5281/zenodo.18847120"
+    },
+    {
+      "id": "18846514",
+      "date": "2026-03-03",
+      "version": "v1",
+      "type": "Technical note",
+      "title": "Runtime Responsibility Boundaries: A Missing Control Layer in Regulated Human-AI Systems",
+      "area": "KI-Governance · AI governance",
+      "de": "Konzeptioneller Ansatz zur Abgrenzung von Laufzeitverantwortung und zulässiger Fortsetzung. Externe Validierung wird hier nicht behauptet.",
+      "en": "Conceptual approach to runtime responsibility boundaries and admissible continuation. External validation is not asserted here.",
+      "access": "open",
+      "doi": "10.5281/zenodo.18846514"
     }
-  ]
+  ],
+  "scope": {
+    "as_of": "2026-12-04",
+    "filtered_entries_reviewed": 49,
+    "current_included": 45,
+    "historical_included": 2,
+    "excluded_drafts": 2,
+    "excluded_conflicting_circulation": 2,
+    "meaning": "Complete review of the displayed filtered snapshot; not a claim that every version or future publication is indexed."
+  }
 }
