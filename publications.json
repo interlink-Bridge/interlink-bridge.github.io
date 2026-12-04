@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-04",
   "complete": false,
-  "source": "Open-labelled entries in author Zenodo uploads dashboard, first page only",
+  "source": "Open-labelled entries in author's Zenodo uploads dashboard, first page of default and all-versions views; restricted entries excluded",
   "records": [
     {
       "title": "Evidence Integrity for Municipal Infrastructure Decisions: A fail-closed change and attestation workflow for a municipal data-centre assessment cockpit",
@@ -38,6 +38,46 @@
       "area": "Mathematik · Mathematics",
       "access": "open",
       "doi": "10.5281/zenodo.24352407"
+    },
+    {
+      "title": "An Exact Symmetry-Locked Physical-Time Counterconstruction to First-Order Angular Turnover with Matched-Path and Fixed-Scale Transfer-Threshold Classifications",
+      "id": "23063122",
+      "date": "2026-09-30",
+      "version": "v1.0",
+      "type": "Technical note",
+      "de": "Spezielle periodische Navier–Stokes-Familie und zwei Transferprotokolle. Familienbezogene lokale Resultate; keine Aussage zur globalen Regularität.",
+      "en": "Specific periodic Navier–Stokes family and two transfer protocols. Family-specific local results; no global regularity claim.",
+      "area": "Mathematik · Mathematics",
+      "access": "open",
+      "doi": "10.5281/zenodo.23063122"
+    },
+    {
+      "title": "On Gröchenig's Problem 4.12: Failure and Central-Dominance Repair of Beurling-Density Variation Diminution for Gaussian Shifts",
+      "id": "24349864",
+      "date": "2026-11-18",
+      "version": "2.1",
+      "type": "Preprint",
+      "de": "Historische Fassung: korrigierte algebraische Entwicklung in Lemma 2.6. Aktuelle Fassung: v2.2.",
+      "en": "Historical version: corrected algebraic expansion in Lemma 2.6. Current listed version: v2.2.",
+      "area": "Mathematik · Mathematics",
+      "historical": true,
+      "successor": "24352407",
+      "access": "open",
+      "doi": "10.5281/zenodo.24349864"
+    },
+    {
+      "title": "On Gröchenig's Problem 4.12: Failure and Central-Dominance Repair of Beurling-Density Variation Diminution for Gaussian Shifts",
+      "id": "23055369",
+      "date": "2026-09-30",
+      "version": "v2.0",
+      "type": "Preprint",
+      "de": "Historische Fassung der Untersuchung zur Variationsverminderung. Aktuelle Fassung: v2.2.",
+      "en": "Historical version of the variation-diminution investigation. Current listed version: v2.2.",
+      "area": "Mathematik · Mathematics",
+      "historical": true,
+      "successor": "24352407",
+      "access": "open",
+      "doi": "10.5281/zenodo.23055369"
     }
   ]
 }
